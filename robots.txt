@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://VOTRE-PSEUDO-GITHUB.github.io/sitemap.xml
+Sitemap: https://youtos06.github.io/sitemap.xml
