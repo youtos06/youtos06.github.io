@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://VOTRE-PSEUDO-GITHUB.github.io/sitemap.xml
